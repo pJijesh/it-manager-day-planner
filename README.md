@@ -136,7 +136,7 @@ Bad input stops the run with every problem listed (with line numbers) and exit s
 - The diagrams were rendered with the Mermaid CLI and checked by eye.
 - The England and Wales bank holiday dates for 2026 in the example profile were checked against the GOV.UK bank holidays data.
 - No claim is made that any frequency in the operating rhythm is required by a law, regulation or standard, and no primary source was relied on for the rhythm.
-- The tool has been run only on the fictional example and on synthetic test input, not in a real working week. It was run on Python 3.13 here. The CI matrix covers 3.10 to 3.13 and was not run from this environment.
+- The tool has been run only on the fictional example and on synthetic test input, not in a real working week. It was run on Python 3.13 here. The CI matrix covers 3.10 to 3.13 and passes on GitHub Actions.
 - The light theme, the print layout and the dark colour scheme (`prefers-color-scheme`) of the HTML were each looked at in Chromium. The HTML was not opened in other browsers.
 
 ## Roadmap
